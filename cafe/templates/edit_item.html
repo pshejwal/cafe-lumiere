@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Item | Café Lumière</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #F5EFE6;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 450px;
+            margin: auto;
+            background: #FFFCF7;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(70,45,25,0.12);
+        }
+
+        h2 {
+            text-align: center;
+            color: #70452C;
+            font-family: Georgia, serif;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 15px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #70452C;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            color: #70452C;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>☕ Café Lumière</h2>
+
+    <h3>Edit Food Item</h3>
+
+    <form method="POST" enctype="multipart/form-data"></form>        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">Update Item</button>
+    </form>
+
+    <a href="{% url 'add_item' %}">Back to Food Menu</a>
+
+</div>
+
+</body>
+</html>
